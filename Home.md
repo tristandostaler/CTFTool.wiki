@@ -1,6 +1,9 @@
 # Welcome to the CTFTool wiki!
 
-# SQL Injection:  
+First of all, call Tools.utils.get_usefull_functions() and have a look around.  
+In Tools, you have multiple usefull tools like Tools.SQLiTool or Tools.XSSTool.  
+
+# SQLiTool - SQL Injection:  
 This is a step by step example using the first SQLi challenge on https://ringzer0team.com.  
 The link to the challenge is: https://ringzer0team.com/challenges/1  
 
