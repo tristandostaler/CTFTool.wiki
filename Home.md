@@ -1,4 +1,13 @@
 # Welcome to the CTFTool wiki!
+To install on ubuntu, you can run ./setup.sh and then follow the instruction.
+To install on windows, use the same logic but DIY.
+
+To use the tool, you have multiple options:
+1. You can launch main.py to launch the web browser and then use the IPython interactive console to interact with the tools and the browser.
+2. You can use the template_for_custom_run.py file to create your own script if needed.
+3. The **easiest method** is to use Visual Studio Code (cross platform). Once VS Code is installed, install the extension "donjayamanne.python". Then, follow these instructions:
+Open the main.py file -> Right click -> "Run Python File in Terminal". If Burp is not running with the proxy using "127.0.0.1:8080", the launch will fail because it uses the defaults arguments (where Burp is assumed to be used). If it happens, in the terminal press the up arrow and give the arguments to match your case. Once everything is running fine, open the file "empty_for_REPL_with_import.py" to create you function using the python REPL. ex: add some logic or a function, select the added code, Right click -> "Run Selection/Line in Python Terminal" -> Press enter. If you created a function, you can then call it in the terminal.
+4. The **more powerfull method** is to use Sublime Text 3.
 
 First of all, call Tools.utils.get_usefull_functions() and have a look around.  
 In Tools, you have multiple usefull tools like Tools.SQLiTool or Tools.XSSTool.  
