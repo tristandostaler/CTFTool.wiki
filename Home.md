@@ -7,7 +7,8 @@ To use the tool, you have multiple options:
 2. You can use the template_for_custom_run.py file to create your own script if needed.
 3. The **easiest method** is to use Visual Studio Code (cross platform). Once VS Code is installed, install the extension "donjayamanne.python". Then, follow these instructions:
 Open the main.py file -> Right click -> "Run Python File in Terminal". If Burp is not running with the proxy using "127.0.0.1:8080", the launch will fail because it uses the defaults arguments (where Burp is assumed to be used). If it happens, in the terminal press the up arrow and give the arguments to match your case. Once everything is running fine, open the file "empty_for_REPL_with_import.py" to create you function using the python REPL. ex: add some logic or a function, select the added code, Right click -> "Run Selection/Line in Python Terminal" -> Press enter. If you created a function, you can then call it in the terminal.
-4. The **more powerfull method** is to use Sublime Text 3 (https://sublimerepl.readthedocs.io/en/latest/).
+4. The **more powerfull method** is to use Sublime Text 3 with the SublimeREPL extension (https://sublimerepl.readthedocs.io/en/latest/). One limitation is that the REPL window needs to be in the same window as the rest of the project. To ease everything when working, I use the extension "Origami": create a Pane bellow the main one and put the REPL tab there. Once both extension are installed, to use the tool follow these instructions:
+to come...
 
 First of all, call Tools.utils.get_usefull_functions() and have a look around.  
 In Tools, you have multiple usefull tools like Tools.SQLiTool or Tools.XSSTool.  
