@@ -1,5 +1,5 @@
 # Welcome to the CTFTool wiki!
-To install on ubuntu, you can run ./setup.sh and then follow the instruction.
+To install on ubuntu, you can run ./setup.sh and then follow the instruction.  
 To install on windows, use the same logic but DIY.
 
 To use the tool, you have multiple options:
